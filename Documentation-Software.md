@@ -8,7 +8,7 @@ A settings.json file will be created where the properties of the documentation f
 
 This is the code in the settings.json file:
 
-`{
+{
     "autoDocstring.docstringFormat": "numpy",
     "autoDocstring.includeExtendedSummary": true,
     "autoDocstring.includeName": true,
@@ -16,12 +16,12 @@ This is the code in the settings.json file:
     "autoDocstring.startOnNewLine": true,
     "workbench.colorTheme": "GitHub Dark Default"
 }
-`
+
 Then we have to put 3 pairs of double quotation marks to add the documentation format.
 
 Here is an example, it shows the documentation format for a simple addition function:
 
-`def add(number1, number2):
+def add(number1, number2):
     """
     add adds 2 numbers
 
@@ -40,4 +40,4 @@ Here is an example, it shows the documentation format for a simple addition func
         Sum
     """
     return number1 + number2
-`
+
