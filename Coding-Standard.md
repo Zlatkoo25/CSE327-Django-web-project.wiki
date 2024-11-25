@@ -1,4 +1,4 @@
 Adopt PEP-8 Coding Standard for Python
 
-Link below:
+Link:
 https://peps.python.org/pep-0008
